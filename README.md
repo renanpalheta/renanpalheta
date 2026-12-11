@@ -1,6 +1,6 @@
  <div align="center">
 
-# RENAN PALHETA DA SILVA
+# RENAN PALHETA 
 
 ### `DEVOPS JÚNIOR | SRE | ENGENHEIRO DE COMPUTAÇÃO`
 
